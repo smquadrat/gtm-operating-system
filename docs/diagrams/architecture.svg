@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 0 1600 800">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="60" y="80" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" fill="#1E2933" font-weight="700" text-anchor="start">Architecture</text>
+<text x="60" y="150" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6875" font-weight="700" text-anchor="start" letter-spacing="1.2">DATA</text>
+<text x="440" y="150" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6875" font-weight="700" text-anchor="start" letter-spacing="1.2">SQL MODELS (DUCKDB)</text>
+<text x="880" y="150" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6875" font-weight="700" text-anchor="start" letter-spacing="1.2">DECISION MODELS (PYTHON)</text>
+<text x="1270" y="150" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6875" font-weight="700" text-anchor="start" letter-spacing="1.2">OUTPUTS</text>
+<rect x="60" y="170" width="320" height="480" rx="14" fill="#F4F6F8"/>
+<text x="82" y="210" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1E2933" font-weight="700" text-anchor="start">Synthetic B2B SaaS / AI</text>
+<text x="82" y="234" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1E2933" font-weight="700" text-anchor="start">warehouse, seed 42</text>
+<rect x="82" y="254" width="276" height="40" rx="8" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1"/>
+<text x="98" y="280" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1F3A5F" font-weight="600" text-anchor="start">accounts</text>
+<text x="342" y="280" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="500" text-anchor="end">50,000</text>
+<rect x="82" y="304" width="276" height="40" rx="8" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1"/>
+<text x="98" y="330" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1F3A5F" font-weight="600" text-anchor="start">product_events</text>
+<text x="342" y="330" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="500" text-anchor="end">123,345</text>
+<rect x="82" y="354" width="276" height="40" rx="8" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1"/>
+<text x="98" y="380" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1F3A5F" font-weight="600" text-anchor="start">opportunities</text>
+<text x="342" y="380" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="500" text-anchor="end">10,090</text>
+<rect x="82" y="404" width="276" height="40" rx="8" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1"/>
+<text x="98" y="430" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1F3A5F" font-weight="600" text-anchor="start">reps</text>
+<text x="342" y="430" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="500" text-anchor="end">49</text>
+<text x="82" y="498.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">Planted in the data:</text>
+<text x="82" y="519.025" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">3 business problems,</text>
+<text x="82" y="540.05" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">noise, a year-end dip</text>
+<text x="82" y="561.075" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">and a decoy signal.</text>
+<rect x="440" y="170" width="380" height="78" rx="12" fill="#F4F6F8"/>
+<text x="462" y="202" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1F3A5F" font-weight="700" text-anchor="start">Staging</text>
+<text x="462" y="228" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">5 views: typing, flags, snapshot date</text>
+<rect x="440" y="260" width="380" height="78" rx="12" fill="#F4F6F8"/>
+<text x="462" y="292" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1F3A5F" font-weight="700" text-anchor="start">Intermediate</text>
+<text x="462" y="318" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">int_account_funnel: one row per account</text>
+<rect x="440" y="350" width="380" height="300" rx="12" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1.5"/>
+<text x="462" y="384" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1F3A5F" font-weight="700" text-anchor="start">Marts</text>
+<text x="462" y="424" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1E2933" font-weight="600" text-anchor="start">01  Activation funnel</text>
+<text x="462" y="448" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6875" font-weight="400" text-anchor="start">cohort matrix, z-test, diff-in-diff</text>
+<text x="462" y="496" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1E2933" font-weight="600" text-anchor="start">02  PQL scoring</text>
+<text x="462" y="520" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6875" font-weight="400" text-anchor="start">0-100 score, tier lift, precision / recall</text>
+<text x="462" y="568" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" fill="#1E2933" font-weight="600" text-anchor="start">03  Rep capacity model</text>
+<text x="462" y="592" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6875" font-weight="400" text-anchor="start">coverage, win rate, opp load, whitespace</text>
+<rect x="880" y="170" width="330" height="165" rx="12" fill="#1F3A5F"/>
+<text x="902" y="206" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="start">Capacity optimizer</text>
+<text x="902" y="238.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#DCE4EC" font-weight="400" text-anchor="start">SciPy milp (HiGHS) mixed-integer</text>
+<text x="902" y="259.025" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#DCE4EC" font-weight="400" text-anchor="start">program: integer rep moves plus</text>
+<text x="902" y="280.05" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#DCE4EC" font-weight="400" text-anchor="start">lead routing, maximizing ARR under</text>
+<text x="902" y="301.075" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#DCE4EC" font-weight="400" text-anchor="start">SLA, ramp, floor and quota limits.</text>
+<rect x="880" y="347" width="330" height="150" rx="12" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1.5"/>
+<text x="902" y="381" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1F3A5F" font-weight="700" text-anchor="start">Scenario analysis</text>
+<text x="902" y="409.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">Shadow price per pod, sensitivity</text>
+<text x="902" y="430.025" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">tornado, 3-quarter ramp plan with</text>
+<text x="902" y="451.05" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">Monte Carlo P10 to P90 range</text>
+<rect x="880" y="509" width="330" height="141" rx="12" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1.5"/>
+<text x="902" y="547" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1F3A5F" font-weight="700" text-anchor="start">Statistics</text>
+<text x="902" y="575.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">Significance tests, minimum</text>
+<text x="902" y="596.025" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">detectable effect, test sizing</text>
+<rect x="1270" y="170" width="270" height="152" rx="12" fill="#F4F6F8"/>
+<text x="1292" y="210" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="700" text-anchor="start">Streamlit dashboard</text>
+<text x="1292" y="242.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">3 tabs, sliders that</text>
+<text x="1292" y="263.025" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">re-solve, SQL per tab</text>
+<rect x="1270" y="334" width="270" height="152" rx="12" fill="#F4F6F8"/>
+<text x="1292" y="374" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="700" text-anchor="start">Sample memo</text>
+<text x="1292" y="406.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">in the README: plan,</text>
+<text x="1292" y="427.025" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">impact, risks</text>
+<rect x="1270" y="498" width="270" height="152" rx="12" fill="#F4F6F8"/>
+<text x="1292" y="538" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="700" text-anchor="start">PDF one-pager</text>
+<text x="1292" y="570.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">QBR summary built</text>
+<text x="1292" y="591.025" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#5B6875" font-weight="400" text-anchor="start">from model output</text>
+<line x1="388" y1="410" x2="422" y2="410" stroke="#8A96A3" stroke-width="2.5"/><polygon points="432,410 420,403 420,417" fill="#8A96A3"/>
+<line x1="828" y1="410" x2="862" y2="410" stroke="#8A96A3" stroke-width="2.5"/><polygon points="872,410 860,403 860,417" fill="#8A96A3"/>
+<line x1="1218" y1="410" x2="1252" y2="410" stroke="#8A96A3" stroke-width="2.5"/><polygon points="1262,410 1250,403 1250,417" fill="#8A96A3"/>
+<rect x="60" y="680" width="1480" height="84" rx="12" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1.5"/>
+<text x="84" y="714" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6875" font-weight="700" text-anchor="start" letter-spacing="1.2">QUALITY GATES</text>
+<text x="84" y="742" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1E2933" font-weight="500" text-anchor="start">39 pytest tests: each finding, every SQL block, optimizer constraints   |   ruff lint and format   |   GitHub Actions CI on Python 3.11 and 3.12   |   deterministic, reproducible data</text>
+</svg>

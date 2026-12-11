@@ -1,0 +1,24 @@
+[project]
+name = "gtm-operating-system"
+version = "3.0.0"
+description = "DuckDB SQL diagnosis and a SciPy MILP for sales capacity planning, run on a synthetic B2B SaaS company."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "ANN"]
+ignore = [
+    "ANN401",  # Any is acceptable for pandas-heavy helpers
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["ANN"]
+"dashboard.py" = ["ANN", "E501"]  # long f-strings hold report prose
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,4 @@
+# Extra dependencies for building the static PDF one-pager only.
+-r ../requirements.txt
+matplotlib>=3.8
+reportlab>=4.0

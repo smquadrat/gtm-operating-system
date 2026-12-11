@@ -1,0 +1,51 @@
+# Changelog
+
+## v3.0.0
+
+- The phased plan reports the share of 2,000 simulations in which the plan beats the current allocation.
+- `model/benchmark.py` compares the optimizer with a coverage rule, an ARR-per-rep greedy and a local search.
+  Results are in the README and ADR 0001. The generator takes a seed so the benchmark can run on a second company.
+- README organized around the four decisions, with results against the planted data and a list of the
+  segment names that are hard-coded.
+- System overview and architecture diagrams (SVG, PNG and Mermaid) and a 1200 x 627 social preview image.
+- Sample board memo and one-page QBR from the synthetic company. The QBR builds its recommendation sentence
+  from the move table.
+- Dashboard labels in sentence case.
+- This changelog.
+
+## v2.0.0
+
+Data
+- Cohort-level noise on step rates and pod targets, so results scatter around the planted values.
+- Year-end dip: 2025-Q4 brings more signups at lower intent in every segment.
+- Decoy signal: raw API volume shows a 1.31x lift when segments are pooled and about 1.0x within segment.
+
+Analysis
+- dbt-style SQL layering: `sql/staging`, `sql/intermediate` and marts.
+- Two-proportion z-tests and difference-in-differences against a pooled control group for the activation drop.
+  An all-segment dip flag handles seasonality.
+- Hypothesis, A/B test design and a minimum detectable effect calculator.
+- Lead routing cutoff set from precision, recall and spare AE capacity.
+
+Optimization
+- Shadow prices: marginal ARR of one more AE per pod.
+- Sensitivity tornado across six assumptions.
+- Three-quarter plan with ramp curves and a 2,000-draw Monte Carlo P10 to P90 range.
+- `MODEL_LIMITATIONS`: what the model leaves out.
+
+Other
+- Board memo in the README and a static PDF one-pager.
+- Status badges, `pyproject.toml`, ruff lint and format checks in CI, type hints.
+- ADR 0001: mixed-integer program over a greedy heuristic.
+- Tests for each finding and each scenario output.
+
+## v1.0.0
+
+- Deterministic synthetic warehouse (seed 42): 50,000 accounts, product events, opportunities and 49 AEs across
+  nine territory pods. Three planted problems: an activation drop, unrouted AI leads and a capacity imbalance.
+- DuckDB SQL for the activation funnel with quarter-over-quarter cliff detection by cohort. A 0-100 PQL score
+  with tier lift and the unassigned queue. A rep and pod capacity model with coverage bands.
+- Mixed-integer reallocation optimizer (`scipy.optimize.milp`) with SLA caps, ramp, coverage floors, quota
+  ceilings and lower win rates for overloaded reps.
+- Streamlit and Plotly dashboard with optimizer sliders and SQL panels.
+- pytest suite and GitHub Actions CI.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="64" y="70" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#4A7BA6" font-weight="700" text-anchor="start" letter-spacing="1.5">SALES CAPACITY PLANNING</text>
+<text x="64" y="122" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="42" fill="#1E2933" font-weight="800" text-anchor="start">Where should the next sales rep go?</text>
+<text x="64" y="160" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#5B6875" font-weight="400" text-anchor="start">A model that places a fixed number of sales reps and decides which leads go to them.</text>
+<text x="64" y="202" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#5B6875" font-weight="700" text-anchor="start" letter-spacing="1.2">DATA IN</text>
+<rect x="64" y="214" width="250" height="168" rx="14" fill="#F4F6F8"/>
+<text x="88" y="250" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="600" text-anchor="start">Accounts</text>
+<text x="88" y="286" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="600" text-anchor="start">Product usage</text>
+<text x="88" y="322" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="600" text-anchor="start">CRM deals</text>
+<text x="88" y="358" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="600" text-anchor="start">Sales team</text>
+<text x="384" y="202" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#5B6875" font-weight="700" text-anchor="start" letter-spacing="1.2">MODEL</text>
+<line x1="320" y1="298.0" x2="366" y2="298.0" stroke="#8A96A3" stroke-width="2.5"/><polygon points="376,298.0 364,291.0 364,305.0" fill="#8A96A3"/>
+<rect x="384" y="214" width="380" height="78" rx="14" fill="#FFFFFF" stroke="#D5DBE1" stroke-width="1.5"/>
+<text x="408" y="250" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#1E2933" font-weight="700" text-anchor="start">1  Find what&#x27;s broken</text>
+<text x="408" y="274" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#5B6875" font-weight="500" text-anchor="start">SQL</text>
+<rect x="384" y="304" width="380" height="78" rx="14" fill="#1F3A5F"/>
+<text x="408" y="340" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">2  Choose the best plan</text>
+<text x="408" y="364" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#C9D6E3" font-weight="500" text-anchor="start">Python optimization</text>
+<text x="834" y="202" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#5B6875" font-weight="700" text-anchor="start" letter-spacing="1.2">DECISIONS OUT</text>
+<line x1="770" y1="298.0" x2="816" y2="298.0" stroke="#8A96A3" stroke-width="2.5"/><polygon points="826,298.0 814,291.0 814,305.0" fill="#8A96A3"/>
+<rect x="834" y="214" width="302" height="50" rx="12" fill="#F4F6F8"/>
+<rect x="834" y="214" width="6" height="50" rx="3" fill="#4A7BA6"/>
+<text x="856" y="245" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="600" text-anchor="start">Where to move reps</text>
+<rect x="834" y="273" width="302" height="50" rx="12" fill="#F4F6F8"/>
+<rect x="834" y="273" width="6" height="50" rx="3" fill="#4A7BA6"/>
+<text x="856" y="304" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="600" text-anchor="start">Which leads go to sales</text>
+<rect x="834" y="332" width="302" height="50" rx="12" fill="#F4F6F8"/>
+<rect x="834" y="332" width="6" height="50" rx="3" fill="#4A7BA6"/>
+<text x="856" y="363" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#1E2933" font-weight="600" text-anchor="start">What to fix in the funnel</text>
+<line x1="64" y1="404" x2="1136" y2="404" stroke="#D5DBE1" stroke-width="1"/>
+<text x="64" y="456" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" fill="#1F3A5F" font-weight="800" text-anchor="start">+7.2%</text>
+<text x="64" y="482" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="500" text-anchor="start">more revenue next quarter, same team</text>
+<text x="64" y="534" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" fill="#1F3A5F" font-weight="800" text-anchor="start">95%</text>
+<text x="64" y="560" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="500" text-anchor="start">of 2,000 simulations beat today&#x27;s plan</text>
+<text x="470" y="436" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1E2933" font-weight="700" text-anchor="start">Revenue lift once moved reps are fully ramped</text>
+<text x="470" y="475" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1F3A5F" font-weight="700" text-anchor="start">This model</text>
+<rect x="640" y="456" width="426.0" height="26" rx="4" fill="#1F3A5F"/>
+<text x="1076.0" y="475" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#1F3A5F" font-weight="700" text-anchor="start">+14.2%</text>
+<text x="470" y="513" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="500" text-anchor="start">Usual coverage rule</text>
+<rect x="640" y="494" width="288.0" height="26" rx="4" fill="#D5DBE1"/>
+<text x="938.0" y="513" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="700" text-anchor="start">+9.6%</text>
+<text x="470" y="551" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="500" text-anchor="start">Simple ranking</text>
+<rect x="640" y="532" width="228.0" height="26" rx="4" fill="#D5DBE1"/>
+<text x="878.0" y="551" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B6875" font-weight="700" text-anchor="start">+7.6%</text>
+<text x="64" y="600" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#8A96A3" font-weight="500" text-anchor="start">Synthetic test company, 50,000 accounts, with known problems built in</text>
+<text x="1136" y="600" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#8A96A3" font-weight="500" text-anchor="end">github.com/smquadrat/gtm-operating-system</text>
+</svg>
