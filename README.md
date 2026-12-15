@@ -17,7 +17,7 @@ convert at 42.5%, against 19.0% across all signups. Once moved reps are fully ra
 ARR 14.2% against 9.6% for a coverage-based rule ([details](#optimizer-vs-simple-rules)). These figures describe
 the synthetic company only. The main gaps are listed under [What the model ignores](#what-the-model-ignores).
 
-[![ci](https://github.com/smquadrat/gtm-operating-system/actions/workflows/ci.yml/badge.svg)](https://github.com/smquadrat/gtm-operating-system/actions/workflows/ci.yml)
+[![ci](https://github.com/smquadrat/sales-capacity-territory-planning/actions/workflows/ci.yml/badge.svg)](https://github.com/smquadrat/sales-capacity-territory-planning/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1F3A5F.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-4A7BA6.svg)
 ![DuckDB](https://img.shields.io/badge/SQL-DuckDB-8A96A3.svg)
@@ -346,7 +346,7 @@ Rebuild the PDF: `pip install -r reports/requirements.txt && python reports/buil
 ### Repository map
 
 ```
-gtm-operating-system/
+sales-capacity-territory-planning/
 ├── README.md
 ├── pyproject.toml                  ruff and pytest config
 ├── requirements.txt
