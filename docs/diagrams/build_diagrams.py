@@ -105,7 +105,7 @@ BOX_H, MID = 470, 250
 def system_schematic() -> str:
     """Lead visual: the whole system end to end, from GTM data to decisions."""
     s = Svg(1600, 860)
-    s.text(60, 70, "GTM Operating System", 34, INK, 700)
+    s.text(60, 70, "Sales Capacity & Territory Planning", 34, INK, 700)
     s.text(
         60,
         106,
@@ -457,7 +457,7 @@ def cover() -> str:
         s.rect(bx + lw, y, val * scale, 26, fill, rx=4)
         s.text(bx + lw + val * scale + 10, y + 19, f"+{val}%", 15, ink, 700)
     s.text(64, 600, "Synthetic test company, 50,000 accounts, with known problems built in", 13, GRAY, 500)
-    s.text(1136, 600, "github.com/smquadrat/gtm-operating-system", 13, GRAY, 500, "end")
+    s.text(1136, 600, "github.com/smquadrat/sales-capacity-territory-planning", 13, GRAY, 500, "end")
     return s.render()
 
 

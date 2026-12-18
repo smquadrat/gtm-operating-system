@@ -1,5 +1,5 @@
 [project]
-name = "gtm-operating-system"
+name = "sales-capacity-territory-planning"
 version = "3.0.0"
 description = "DuckDB SQL diagnosis and a SciPy MILP for sales capacity planning, run on a synthetic B2B SaaS company."
 readme = "README.md"

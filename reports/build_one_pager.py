@@ -161,11 +161,11 @@ def build(out: Path = OUT) -> Path:
     )
 
     story = [
-        Paragraph("GTM Operating System: Quarterly Business Review", h1),
+        Paragraph("Sales Capacity & Territory Planning: Quarterly Business Review", h1),
         Paragraph(
             "Synthetic data. A generated B2B SaaS / AI company (seed 42), 50,000 accounts, 2025-Q1 to 2026-Q2, "
             "snapshot 2026-05-15. Dollar figures are illustrative, not a forecast. "
-            "Source: github.com/smquadrat/gtm-operating-system",
+            "Source: github.com/smquadrat/sales-capacity-territory-planning",
             sub,
         ),
         Spacer(1, 6),
@@ -277,7 +277,7 @@ def build(out: Path = OUT) -> Path:
         rightMargin=0.6 * inch,
         topMargin=0.5 * inch,
         bottomMargin=0.45 * inch,
-        title="GTM Operating System QBR One-Pager",
+        title="Sales Capacity & Territory Planning QBR One-Pager",
         author="Sebastian Quadrat",
     )
     doc.build(story)

@@ -1,4 +1,4 @@
-"""GTM Operating System: QBR dashboard on the synthetic company.
+"""Sales Capacity & Territory Planning: QBR dashboard on the synthetic company.
 
 Run locally:
     streamlit run dashboard.py
@@ -49,7 +49,7 @@ STATUS_COLORS = {"STARVED": SLATE, "BALANCED": GRAY, "OVER_ALLOCATED": RISK}
 
 GENERATOR_PATH = REPO_ROOT / "data" / "generate_synthetic_gtm.py"
 
-st.set_page_config(page_title="GTM Operating System", layout="wide")
+st.set_page_config(page_title="Sales Capacity & Territory Planning", layout="wide")
 
 
 def style(fig: go.Figure, height: int = 360, title: str | None = None) -> go.Figure:
@@ -163,7 +163,7 @@ def inspect_sql(filename: str) -> None:
 # Header
 # ---------------------------------------------------------------------------
 ensure_warehouse()
-st.title("GTM Operating System")
+st.title("Sales Capacity & Territory Planning")
 st.caption(
     "Quarterly business review on a synthetic B2B SaaS / AI warehouse: 50,000 accounts, "
     "six quarters (2025-Q1 to 2026-Q2, snapshot 2026-05-15). All data is generated."

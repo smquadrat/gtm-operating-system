@@ -17,6 +17,9 @@ convert at 42.5%, against 19.0% across all signups. Once moved reps are fully ra
 ARR 14.2% against 9.6% for a coverage-based rule ([details](#optimizer-vs-simple-rules)). These figures describe
 the synthetic company only. The main gaps are listed under [What the model ignores](#what-the-model-ignores).
 
+The capacity example in my essay [AI can show your sales team where its time changes the outcome](https://sebastianquadrat.com/writing/ai-shows-where-sales-time-changes-the-outcome/)
+comes from this model. [A short summary of the model](https://sebastianquadrat.com/work/#territory) is on my website.
+
 [![ci](https://github.com/smquadrat/sales-capacity-territory-planning/actions/workflows/ci.yml/badge.svg)](https://github.com/smquadrat/sales-capacity-territory-planning/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-1F3A5F.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-4A7BA6.svg)
